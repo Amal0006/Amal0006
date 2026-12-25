@@ -1,4 +1,3 @@
-
 <div align="center">
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=220&section=header&text=Amal%20A%20S&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=AI%20Application%20Developer%20%7C%20Full-Stack%20Engineer&descSize=16&descAlignY=55" width="100%" alt="Amal A S animated profile header" />
@@ -82,7 +81,22 @@
 
 ## 💡 Featured Projects
 
-### 1. 🤖 RecruitCopilot — AI-Powered Recruitment Assistant
+### 1. 📚 Athenaeum — Learning Management System (LMS)
+
+A full-stack, role-based educational platform for managing courses, students, instructors, assessments, and academic progress.
+
+- 🔐 Implements JWT authentication with `HttpOnly` refresh-token rotation and RBAC for Admin, Instructor, and Student portals.
+- 📝 Supports hierarchical curricula (`Course → Modules → Lessons`), timed quizzes, assignment grading, and real-time progress analytics.
+- 📜 Generates verifiable PDF certificates automatically upon course completion and integrates Cloudinary for media storage.
+
+**Tech Stack:** React, Vite, Tailwind CSS, Node.js, Express.js, MongoDB Atlas, Mongoose, Cloudinary
+
+<p>
+  <a href="https://learning-management-system-orcin-ten.vercel.app"><img src="https://img.shields.io/badge/Live%20Demo-2C5364?style=for-the-badge&logo=vercel&logoColor=white" alt="Live Demo"/></a>
+  <a href="https://github.com/Amal0006/Learning-Management-System"><img src="https://img.shields.io/badge/Source%20Code-181717?style=for-the-badge&logo=github&logoColor=white" alt="Source Code"/></a>
+</p>
+
+### 2. 🤖 RecruitCopilot — AI-Powered Recruitment Assistant
 
 An AI-assisted recruitment app that analyzes resumes and evaluates candidates against job requirements.
 
@@ -97,7 +111,22 @@ An AI-assisted recruitment app that analyzes resumes and evaluates candidates ag
   <a href="https://github.com/Amal0006/recruit-copilot"><img src="https://img.shields.io/badge/Source%20Code-181717?style=for-the-badge&logo=github&logoColor=white" alt="Source Code"/></a>
 </p>
 
-### 2. 🔎 GitHub Explorer
+### 3. 🎓 CampusDesk — Student Management System
+
+A full-stack student management application for organizing student records through a clean, modern interface.
+
+- 🧑‍🎓 Add, view, update, and delete student records.
+- 🗄️ Uses MongoDB for persistent data storage.
+- ✅ Includes data validation and backend API integration.
+
+**Tech Stack:** React, Vite, Node.js, Express.js, MongoDB, Mongoose
+
+<p>
+  <a href="https://campusdesk-yp4d.onrender.com"><img src="https://img.shields.io/badge/Live%20Demo-2C5364?style=for-the-badge&logo=render&logoColor=white" alt="Live Demo"/></a>
+  <a href="https://github.com/Amal0006/student-management-system"><img src="https://img.shields.io/badge/Source%20Code-181717?style=for-the-badge&logo=github&logoColor=white" alt="Source Code"/></a>
+</p>
+
+### 4. 🔎 GitHub Explorer
 
 A React application for exploring GitHub users and repositories through the GitHub REST API.
 
@@ -111,7 +140,7 @@ A React application for exploring GitHub users and repositories through the GitH
   <a href="https://github.com/Amal0006/github-explorer"><img src="https://img.shields.io/badge/Source%20Code-181717?style=for-the-badge&logo=github&logoColor=white" alt="Source Code"/></a>
 </p>
 
-### 3. ✅ Task Tracker
+### 5. ✅ Task Tracker
 
 A full-stack task management app featuring a distinctive chalkboard-inspired interface.
 
@@ -126,7 +155,7 @@ A full-stack task management app featuring a distinctive chalkboard-inspired int
   <a href="https://github.com/Amal0006/task-tracker-server"><img src="https://img.shields.io/badge/Backend-181717?style=for-the-badge&logo=github&logoColor=white" alt="Backend"/></a>
 </p>
 
-### 4. 🏫 Smart Campus Navigator
+### 6. 🏫 Smart Campus Navigator
 
 A campus navigation project that helps users explore campus locations through a modern web interface.
 
@@ -134,21 +163,6 @@ A campus navigation project that helps users explore campus locations through a 
 
 <p>
   <a href="https://github.com/Amal0006/navigate-smart-campus"><img src="https://img.shields.io/badge/Source%20Code-181717?style=for-the-badge&logo=github&logoColor=white" alt="Source Code"/></a>
-</p>
-
-### 5. 🎓 CampusDesk — Student Management System
-
-A full-stack student management application for organizing student records through a clean, modern interface.
-
-- 🧑‍🎓 Add, view, update, and delete student records.
-- 🗄️ Uses MongoDB for persistent data storage.
-- ✅ Includes data validation and backend API integration.
-
-**Tech Stack:** React, Vite, Node.js, Express.js, MongoDB, Mongoose
-
-<p>
-  <a href="https://campusdesk-yp4d.onrender.com"><img src="https://img.shields.io/badge/Live%20Demo-2C5364?style=for-the-badge&logo=render&logoColor=white" alt="Live Demo"/></a>
-  <a href="https://github.com/Amal0006/student-management-system"><img src="https://img.shields.io/badge/Source%20Code-181717?style=for-the-badge&logo=github&logoColor=white" alt="Source Code"/></a>
 </p>
 
 ---
